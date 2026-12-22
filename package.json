@@ -1,0 +1,56 @@
+{
+  "name": "@joliegg/youtube",
+  "version": "0.1.0",
+  "description": "Tools to read, write and moderate YouTube's live chat",
+  "author": "Diana Islas Ocampo",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "bun": "./src/index.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "README.md",
+    "LICENSE.md",
+    "package.json",
+    "src",
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit && tsc --noEmit --project test",
+    "test": "bun test",
+    "test:coverage": "bun test --coverage",
+    "build": "bun run lint && bun run typecheck && bun test && rm -rf ./dist && bun run build:javascript && bun run build:declarations",
+    "build:javascript": "bun build ./src/index.ts --outdir ./dist --target node --format esm --packages external --sourcemap=linked",
+    "build:declarations": "tsc --project tsconfig.build.json",
+    "docs": "typedoc",
+    "prepublishOnly": "bun run build && bun run docs"
+  },
+  "engines": {
+    "bun": ">=1.2.0",
+    "node": ">=22.4.0"
+  },
+  "dependencies": {
+    "youtubei.js": "^18.3.0"
+  },
+  "devDependencies": {
+    "@aegis-framework/eslint-config": "^0.1.0",
+    "@eslint/js": "^10.0.1",
+    "@types/bun": "^1.5.0",
+    "eslint": "^10.17.0",
+    "typedoc": "^0.28.20",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.77.0"
+  },
+  "packageManager": "bun@1.5.0"
+}
