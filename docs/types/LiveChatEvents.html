@@ -12,7 +12,7 @@
 <h1>Type Alias LiveChatEvents</h1></div>
 <div class="tsd-signature"><span class="tsd-signature-keyword">type</span> <span class="tsd-kind-type-alias">LiveChatEvents</span> <span class="tsd-signature-symbol">=</span> <span class="tsd-signature-symbol">{</span><br/>    <a class="tsd-kind-property" href="#action">action</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>action<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">unknown</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#authorremoved">authorRemoved</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>channelId<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#connected">connected</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>details<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">earlier</span><span class="tsd-signature-symbol">:</span> <a href="ChatItem.html" class="tsd-signature-type tsd-kind-type-alias">ChatItem</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">video</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/Video.html" class="tsd-signature-type tsd-kind-interface">Video</a> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#deleted">deleted</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>messageId<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#ended">ended</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>video<span class="tsd-signature-symbol">:</span> <a href="../interfaces/Video.html" class="tsd-signature-type tsd-kind-interface">Video</a><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#error">error</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>error<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">unknown</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#live">live</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>video<span class="tsd-signature-symbol">:</span> <a href="../interfaces/Video.html" class="tsd-signature-type tsd-kind-interface">Video</a><span class="tsd-signature-symbol">,</span> details<span class="tsd-signature-symbol">:</span> <a href="../interfaces/LiveDetails.html" class="tsd-signature-type tsd-kind-interface">LiveDetails</a><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#message">message</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>message<span class="tsd-signature-symbol">:</span> <a href="../interfaces/ChatMessage.html" class="tsd-signature-type tsd-kind-interface">ChatMessage</a><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#offline">offline</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>details<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">retryIn</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#paid">paid</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>item<span class="tsd-signature-symbol">:</span> <a href="../interfaces/PaidItem.html" class="tsd-signature-type tsd-kind-interface">PaidItem</a><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#pinned">pinned</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>pin<span class="tsd-signature-symbol">:</span> <a href="../interfaces/PinnedMessage.html" class="tsd-signature-type tsd-kind-interface">PinnedMessage</a> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">null</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#pinning">pinning</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>allowed<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#reconnecting">reconnecting</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>details<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">retryIn</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#unrecognized">unrecognized</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>details<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">outline</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">what</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#waiting">waiting</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>video<span class="tsd-signature-symbol">:</span> <a href="../interfaces/Video.html" class="tsd-signature-type tsd-kind-interface">Video</a><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">;</span><br/><span class="tsd-signature-symbol">}</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in src/liveChat.ts:120</li></ul></aside>
+<li>Defined in <a href="https://github.com/joliegg/youtube/blob/076be9acb0a0bd106223904a0f17eeae412fe69c/src/liveChat.ts#L120">src/liveChat.ts:120</a></li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -45,99 +45,99 @@
 <div class="tsd-comment tsd-typography"><p>Every chat action, as youtubei.js parsed it, for what the other events leave out.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in src/liveChat.ts:155</li></ul></aside></section>
+<li>Defined in <a href="https://github.com/joliegg/youtube/blob/076be9acb0a0bd106223904a0f17eeae412fe69c/src/liveChat.ts#L155">src/liveChat.ts:155</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="authorremoved"><span>author<wbr/>Removed</span><a href="#authorremoved" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">authorRemoved</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>channelId<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]</span></div>
 <div class="tsd-comment tsd-typography"><p>Everything someone wrote was removed: a timeout or a ban (YouTube doesn't say which).</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in src/liveChat.ts:140</li></ul></aside></section>
+<li>Defined in <a href="https://github.com/joliegg/youtube/blob/076be9acb0a0bd106223904a0f17eeae412fe69c/src/liveChat.ts#L140">src/liveChat.ts:140</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="connected"><span>connected</span><a href="#connected" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">connected</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>details<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">earlier</span><span class="tsd-signature-symbol">:</span> <a href="ChatItem.html" class="tsd-signature-type tsd-kind-type-alias">ChatItem</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">video</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/Video.html" class="tsd-signature-type tsd-kind-interface">Video</a> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">]</span></div>
 <div class="tsd-comment tsd-typography"><p>The chat was joined: <code>earlier</code> is what it already had.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in src/liveChat.ts:122</li></ul></aside></section>
+<li>Defined in <a href="https://github.com/joliegg/youtube/blob/076be9acb0a0bd106223904a0f17eeae412fe69c/src/liveChat.ts#L122">src/liveChat.ts:122</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="deleted"><span>deleted</span><a href="#deleted" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">deleted</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>messageId<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]</span></div>
 <div class="tsd-comment tsd-typography"><p>A message was deleted.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in src/liveChat.ts:137</li></ul></aside></section>
+<li>Defined in <a href="https://github.com/joliegg/youtube/blob/076be9acb0a0bd106223904a0f17eeae412fe69c/src/liveChat.ts#L137">src/liveChat.ts:137</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="ended"><span>ended</span><a href="#ended" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">ended</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>video<span class="tsd-signature-symbol">:</span> <a href="../interfaces/Video.html" class="tsd-signature-type tsd-kind-interface">Video</a><span class="tsd-signature-symbol">]</span></div>
 <div class="tsd-comment tsd-typography"><p>The stream ended (not a lost connection).</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in src/liveChat.ts:149</li></ul></aside></section>
+<li>Defined in <a href="https://github.com/joliegg/youtube/blob/076be9acb0a0bd106223904a0f17eeae412fe69c/src/liveChat.ts#L149">src/liveChat.ts:149</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="error"><span>error</span><a href="#error" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">error</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>error<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">unknown</span><span class="tsd-signature-symbol">]</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in src/liveChat.ts:160</li></ul></aside></section>
+<li>Defined in <a href="https://github.com/joliegg/youtube/blob/076be9acb0a0bd106223904a0f17eeae412fe69c/src/liveChat.ts#L160">src/liveChat.ts:160</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="live"><span>live</span><a href="#live" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">live</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>video<span class="tsd-signature-symbol">:</span> <a href="../interfaces/Video.html" class="tsd-signature-type tsd-kind-interface">Video</a><span class="tsd-signature-symbol">,</span> details<span class="tsd-signature-symbol">:</span> <a href="../interfaces/LiveDetails.html" class="tsd-signature-type tsd-kind-interface">LiveDetails</a><span class="tsd-signature-symbol">]</span></div>
 <div class="tsd-comment tsd-typography"><p>A video began broadcasting (or was, when its chat was joined): once per video.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in src/liveChat.ts:125</li></ul></aside></section>
+<li>Defined in <a href="https://github.com/joliegg/youtube/blob/076be9acb0a0bd106223904a0f17eeae412fe69c/src/liveChat.ts#L125">src/liveChat.ts:125</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="message"><span>message</span><a href="#message" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">message</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>message<span class="tsd-signature-symbol">:</span> <a href="../interfaces/ChatMessage.html" class="tsd-signature-type tsd-kind-interface">ChatMessage</a><span class="tsd-signature-symbol">]</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in src/liveChat.ts:133</li></ul></aside></section>
+<li>Defined in <a href="https://github.com/joliegg/youtube/blob/076be9acb0a0bd106223904a0f17eeae412fe69c/src/liveChat.ts#L133">src/liveChat.ts:133</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="offline"><span>offline</span><a href="#offline" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">offline</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>details<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">retryIn</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">]</span></div>
 <div class="tsd-comment tsd-typography"><p>The channel isn't broadcasting: it's looked at again in <code>retryIn</code> milliseconds.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in src/liveChat.ts:131</li></ul></aside></section>
+<li>Defined in <a href="https://github.com/joliegg/youtube/blob/076be9acb0a0bd106223904a0f17eeae412fe69c/src/liveChat.ts#L131">src/liveChat.ts:131</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="paid"><span>paid</span><a href="#paid" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">paid</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>item<span class="tsd-signature-symbol">:</span> <a href="../interfaces/PaidItem.html" class="tsd-signature-type tsd-kind-interface">PaidItem</a><span class="tsd-signature-symbol">]</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in src/liveChat.ts:134</li></ul></aside></section>
+<li>Defined in <a href="https://github.com/joliegg/youtube/blob/076be9acb0a0bd106223904a0f17eeae412fe69c/src/liveChat.ts#L134">src/liveChat.ts:134</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="pinned"><span>pinned</span><a href="#pinned" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">pinned</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>pin<span class="tsd-signature-symbol">:</span> <a href="../interfaces/PinnedMessage.html" class="tsd-signature-type tsd-kind-interface">PinnedMessage</a> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">null</span><span class="tsd-signature-symbol">]</span></div>
 <div class="tsd-comment tsd-typography"><p>What's pinned, whoever pinned it; null once it isn't.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in src/liveChat.ts:143</li></ul></aside></section>
+<li>Defined in <a href="https://github.com/joliegg/youtube/blob/076be9acb0a0bd106223904a0f17eeae412fe69c/src/liveChat.ts#L143">src/liveChat.ts:143</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="pinning"><span>pinning</span><a href="#pinning" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">pinning</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>allowed<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">]</span></div>
 <div class="tsd-comment tsd-typography"><p>Whether the account may pin (only a channel's owner may), once a message's menu says, and when it changes.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in src/liveChat.ts:146</li></ul></aside></section>
+<li>Defined in <a href="https://github.com/joliegg/youtube/blob/076be9acb0a0bd106223904a0f17eeae412fe69c/src/liveChat.ts#L146">src/liveChat.ts:146</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="reconnecting"><span>reconnecting</span><a href="#reconnecting" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">reconnecting</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>details<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">reason</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">retryIn</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">]</span></div>
 <div class="tsd-comment tsd-typography"><p>The connection was lost, or is being replaced: it connects again in <code>retryIn</code> milliseconds.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in src/liveChat.ts:152</li></ul></aside></section>
+<li>Defined in <a href="https://github.com/joliegg/youtube/blob/076be9acb0a0bd106223904a0f17eeae412fe69c/src/liveChat.ts#L152">src/liveChat.ts:152</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="unrecognized"><span>unrecognized</span><a href="#unrecognized" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">unrecognized</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>details<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">outline</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">what</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">]</span></div>
 <div class="tsd-comment tsd-typography"><p>YouTube's menus or dialogs weren't what was expected: what was there, for the next change to be read from a log.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in src/liveChat.ts:158</li></ul></aside></section>
+<li>Defined in <a href="https://github.com/joliegg/youtube/blob/076be9acb0a0bd106223904a0f17eeae412fe69c/src/liveChat.ts#L158">src/liveChat.ts:158</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="waiting"><span>waiting</span><a href="#waiting" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">waiting</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">[</span>video<span class="tsd-signature-symbol">:</span> <a href="../interfaces/Video.html" class="tsd-signature-type tsd-kind-interface">Video</a><span class="tsd-signature-symbol">]</span></div>
 <div class="tsd-comment tsd-typography"><p>Its chat was joined before it began broadcasting (a waiting room, a premiere): <code>live</code> comes when it does.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in src/liveChat.ts:128</li></ul></aside></section></section></details></div>
+<li>Defined in <a href="https://github.com/joliegg/youtube/blob/076be9acb0a0bd106223904a0f17eeae412fe69c/src/liveChat.ts#L128">src/liveChat.ts:128</a></li></ul></aside></section></section></details></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">
